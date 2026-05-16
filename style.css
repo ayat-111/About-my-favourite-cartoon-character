@@ -1,0 +1,27 @@
+/*Universal sector:Applies a common font style to every elment*/
+* {
+    font-family:Arial,sans-serfir;
+    font-size:16px;
+}
+/*Element Selector:Styes the whole webpage text*/ body {
+    color:black;
+}
+/*Element Selector:Styles all paragraph text*/
+p{
+    color:dimgray;
+    line-height:1.5;
+}
+/*ID selector:Styles one unique charactr card*/#character-card{
+    width:500px;
+    border:3px solid darkblue;
+}
+/*class Selector:styles repeated character detail items*/
+.detail{
+    color:darkolivegreen;
+    font-weight: bold;
+}
+/*Class selector:Styles the fun fact paragraph*/.fun-fact{
+    border:2px dashed green;
+}
+/*Group Selectoe:applies the same style to h2 and h3/* h2,h3{
+text-align:center;}
